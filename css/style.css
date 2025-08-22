@@ -1,0 +1,18 @@
+ ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-thumb {
+      background-color: #4f46e5; /* Indigo-600 from Tailwind */
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #1e293b; /* Tailwind slate-800 */
+    }
+    .icon-btn {
+      cursor: pointer;
+      transition: color 0.2s ease;
+    }
+    .icon-btn:hover {
+      color: #4f46e5; /* Indigo 600 */
+    }
